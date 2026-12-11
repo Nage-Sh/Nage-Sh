@@ -1,7 +1,6 @@
 ### Hi, I'm Nagesh S 👋
 
-I build **Machine Learning Engineer, AI agent workflows, Data pipelines**. Currently pursuing an **MCA in Artificial Intelligence & Machine Learning** at Jain University, Bengaluru, with prior full-time experience in **Data Analytics** and **Game QA**.
-
+I am a Machine Learning Engineer building autonomous AI agent workflows, real-time data pipelines, and full-stack intelligent systems. Currently pursuing an MCA in Artificial Intelligence & Machine Learning at Jain University, Bengaluru, bringing hands-on industry experience in Data Analytics and Game QA to ship reliable, data-driven software.
 ---
 
 ### 🚀 Featured Engineering Projects
