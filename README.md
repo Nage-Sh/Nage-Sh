@@ -9,7 +9,7 @@ I build **AI agent workflows, real-time security telemetry dashboards, data pipe
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
 | **[Agent P](https://github.com/Nage-Sh/Agent_P)** | Multi-agent AI productivity & browser/email automation platform with persistent task state | Python, Streamlit, OpenRouter API, Playwright, Gmail API, SQLite |
-| | **[Blixtro Inventory System](https://sfscollege/ims)** | Full-stack inventory tracking and stock workflow application | Django, Python, MySQL 
+| **[Blixtro Inventory System](https://sfscollege/ims)** | Full-stack inventory tracking and stock workflow application | Django, Python, MySQL 
 ---
 
 ### 🛠️ Core Stack & Tooling
