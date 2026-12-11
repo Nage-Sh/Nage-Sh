@@ -1,6 +1,6 @@
 ### Hi, I'm Nagesh S 👋
 
-I build **AI agent workflows, real-time security telemetry dashboards, data pipelines, and 2D indie games**. Currently pursuing an **MCA in Artificial Intelligence & Machine Learning** at Jain University, Bengaluru, with prior full-time experience in **Data Analytics** (RSR Technology) and **Game QA** (Side.inc).
+I build **Machine Learning Engineer, AI agent workflows, Data pipelines**. Currently pursuing an **MCA in Artificial Intelligence & Machine Learning** at Jain University, Bengaluru, with prior full-time experience in **Data Analytics** and **Game QA**.
 
 ---
 
